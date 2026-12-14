@@ -60,3 +60,4 @@ The notebook also writes `Model_Comparison.csv` and `Tourism_Predictions.csv` if
 - `Tourism_ML_Project.ipynb`: the notebook, with its stored outputs, that produces every number in the paper.
 - `Korea_Visitor_Arrivals_Forecasting.pdf`: the paper. A Word version is in `Korea_Visitor_Arrivals_Forecasting.docx`.
 - `Korea_Visitor_Arrivals_Research_Proposal.pdf`: the research proposal.
+- `Korea_Visitor_Arrivals_Presentation.pdf`: the ten-slide project presentation. A PowerPoint version is in `Korea_Visitor_Arrivals_Presentation.pptx`.
